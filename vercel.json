@@ -1,0 +1,57 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/Stylux.html" },
+    { "source": "/repro71", "destination": "/Repro71.html" },
+    { "source": "/repro72", "destination": "/Repro72.html" },
+    { "source": "/repro73", "destination": "/Repro73.html" },
+    { "source": "/repro74", "destination": "/Repro74.html" },
+    { "source": "/repro75", "destination": "/Repro75.html" },
+    { "source": "/repro76", "destination": "/Repro76.html" },
+    { "source": "/repro77", "destination": "/Repro77.html" },
+    { "source": "/repro78", "destination": "/Repro78.html" },
+    { "source": "/repro79", "destination": "/Repro80.html" },
+    { "source": "/repro80", "destination": "/Repro81.html" },
+    { "source": "/repro81", "destination": "/Repro82.html" },
+    { "source": "/repro82", "destination": "/Repro82.html" },
+    { "source": "/repro83", "destination": "/Repro83.html" },
+    { "source": "/repro84", "destination": "/Repro84.html" },
+    { "source": "/repro85", "destination": "/Repro85.html" },
+    { "source": "/repro86", "destination": "/Repro86.html" },
+    { "source": "/repro87", "destination": "/Repro87.html" },
+    { "source": "/repro88", "destination": "/Repro88.html" },
+    { "source": "/repro89", "destination": "/Repro89.html" },
+    { "source": "/repro90", "destination": "/Repro90.html" },
+    { "source": "/repro91", "destination": "/Repro91.html" },
+    { "source": "/repro92", "destination": "/Repro92.html" },
+    { "source": "/repro93", "destination": "/Repro93.html" },
+    { "source": "/repro94", "destination": "/Repro94.html" },
+    { "source": "/repro95", "destination": "/Repro95.html" },
+    { "source": "/repro96", "destination": "/Repro96.html" },
+    { "source": "/repro97", "destination": "/Repro97.html" },
+    { "source": "/repro98", "destination": "/Repro98.html" },
+    { "source": "/repro99", "destination": "/Repro99.html" },
+    { "source": "/repro100", "destination": "/Repro100.html" }
+    
+
+  ],
+  "headers": [
+    {
+      "source": "/(.*).js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/(.*).css",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    }
+  ]
+}
